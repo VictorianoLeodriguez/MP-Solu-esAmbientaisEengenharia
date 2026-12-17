@@ -1,0 +1,59 @@
+@use '../../styles/variables' as *;
+
+.projects-section { padding: 82px 0; background: $gray-light; }
+.projects-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  margin-bottom: 32px;
+  .section-title { max-width: 650px; }
+}
+.project-arrows { display: flex; gap: 8px; }
+.project-arrows .MuiIconButton-root {
+  width: 44px; height: 44px; color: $navy; border: 1px solid $border; background: $white;
+  &:hover { background: $navy; color: $white; }
+  svg { font-size: 17px; }
+}
+.projects-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.project-card {
+  overflow: hidden;
+  border: 1px solid transparent;
+  border-radius: 14px;
+  background: $white;
+  transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+  &.is-active { border-color: rgba($blue-light, .75); box-shadow: 0 14px 34px rgba(6,43,67,.12); transform: translateY(-4px); }
+}
+.project-image {
+  position: relative;
+  height: 210px;
+  margin: 8px;
+  display: grid;
+  place-items: center;
+  border: 1px dashed rgba($navy, .22);
+  border-radius: 9px;
+  background: linear-gradient(135deg, #edf3f5, #dbe8ed);
+  span { color: rgba($navy, .42); font-size: .8rem; font-weight: 700; }
+}
+.project-info { padding: 18px 20px 22px; }
+.project-category { color: $blue-light !important; font-size: .72rem !important; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; }
+.project-info h3 { margin: 6px 0 8px; color: $navy; font-family: 'Montserrat', sans-serif; font-size: 1.12rem; }
+.project-info p:last-child { color: $gray-text; font-size: .82rem; line-height: 1.55; }
+.project-dots { display: flex; justify-content: center; gap: 8px; margin-top: 24px; }
+.project-dots button {
+  width: 8px; height: 8px; padding: 0; border: 0; border-radius: 999px; background: #aebdc4; cursor: pointer; transition: width .2s ease, background .2s ease;
+  &.active { width: 24px; background: $blue; }
+  &:focus-visible { outline: 2px solid $blue-light; outline-offset: 3px; }
+}
+@media (max-width: 900px) {
+  .projects-grid { grid-template-columns: 1fr; }
+  .project-card { display: none; }
+  .project-card.is-active { display: block; }
+  .project-image { height: 260px; }
+}
+@media (max-width: 600px) {
+  .projects-section { padding: 58px 0; }
+  .projects-heading { align-items: flex-start; }
+  .project-arrows { margin-top: 4px; }
+  .project-arrows .MuiIconButton-root { width: 40px; height: 40px; }
+  .project-image { height: 220px; }
+}

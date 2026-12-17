@@ -1,0 +1,33 @@
+@use '../../styles/variables' as *;
+
+.contact-banner { background: $navy; color: $white; }
+.contact-inner {
+  min-height: 150px;
+  display: grid;
+  grid-template-columns: 74px 1fr auto;
+  align-items: center;
+  gap: 24px;
+}
+.contact-icon {
+  width: 70px;
+  height: 70px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: rgba($white, .08);
+  color: #73cfe5;
+  svg { font-size: 38px; }
+}
+.contact-copy h2 { margin: 0 0 6px; font-family: 'Montserrat', sans-serif; font-size: 1.55rem; }
+.contact-copy p { color: #b9cbd4; font-size: .9rem; }
+.contact-button { background: $blue-light !important; color: $navy !important; }
+@media (max-width: 900px) {
+  .contact-inner { grid-template-columns: 64px 1fr; padding-block: 28px; }
+  .contact-button { grid-column: 2; justify-self: start; }
+}
+@media (max-width: 600px) {
+  .contact-inner { grid-template-columns: 1fr; gap: 14px; text-align: left; }
+  .contact-icon { width: 58px; height: 58px; }
+  .contact-button { grid-column: 1; width: 100%; }
+  .contact-copy h2 { font-size: 1.35rem; }
+}

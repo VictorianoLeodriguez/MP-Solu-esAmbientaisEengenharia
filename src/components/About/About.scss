@@ -1,0 +1,284 @@
+@use '../../styles/variables' as *;
+
+.about-section {
+  background: $white;
+  padding-bottom: 64px;
+}
+
+.about-banner {
+  position: relative;
+  min-height: 320px;
+  overflow: hidden;
+  background:
+    linear-gradient(112deg, rgba($navy, .97) 0%, rgba($navy, .94) 54%, rgba($blue-secondary, .88) 100%);
+}
+
+.about-banner::after {
+  content: '';
+  position: absolute;
+  left: 48%;
+  bottom: -210px;
+  width: 380px;
+  height: 380px;
+  border: 1px solid rgba($white, .055);
+  border-radius: 50%;
+}
+
+.about-banner-decoration {
+  position: absolute;
+  left: -30px;
+  bottom: -10px;
+  width: 120px;
+  height: 150px;
+  border-radius: 100% 0 0;
+  border: 28px solid rgba($green, .42);
+  border-right: 0;
+  border-bottom: 0;
+  transform: rotate(-18deg);
+}
+
+.about-banner-grid {
+  position: relative;
+  z-index: 2;
+  min-height: 320px;
+  display: grid;
+  grid-template-columns: 58% 42%;
+  align-items: center;
+}
+
+.about-banner-copy { padding: 38px 24px 38px 0; }
+.about-kicker {
+  margin: 0 0 8px;
+  color: #aab9c9;
+  font-size: .72rem;
+  font-weight: 800;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+}
+.about-title {
+  color: $white;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: clamp(2rem, 3.5vw, 2.75rem) !important;
+  line-height: 1.05 !important;
+  letter-spacing: -.02em !important;
+  font-weight: 800 !important;
+}
+.about-subtitle {
+  margin: 12px 0 10px;
+  color: #bdd1da;
+  font-size: 1.05rem;
+  font-weight: 500;
+}
+.about-lead {
+  color: $white;
+  font-size: .95rem;
+  line-height: 1.45;
+}
+.about-banner-button {
+  margin-top: 18px !important;
+  background: $blue-light !important;
+  border-radius: 30px !important;
+  text-transform: none !important;
+  font-weight: 700 !important;
+  padding: 9px 18px !important;
+}
+
+.about-image-placeholder {
+  width: 100%;
+  height: 190px;
+  display: grid;
+  place-items: center;
+  color: rgba($white, .38);
+  border: 1px solid rgba($white, .16);
+  border-radius: 14px;
+  background: rgba($navy, .3);
+  box-shadow: 0 18px 50px rgba($navy, .12);
+
+  svg { font-size: 78px; }
+}
+
+.about-content { padding-top: 24px; }
+.about-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  align-items: stretch;
+}
+.about-card {
+  min-height: 260px;
+  padding: 24px 28px 20px;
+  border-radius: 8px;
+  background: $white;
+  box-shadow: 0 10px 30px rgba($navy, .09);
+  color: $navy;
+}
+.about-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 18px;
+
+  h2 {
+    margin: 0;
+    color: $navy;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.25rem;
+  }
+}
+.about-card-icon {
+  width: 58px;
+  height: 58px;
+  flex: 0 0 58px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: $white;
+  background: $navy;
+
+  svg { font-size: 32px; }
+}
+.about-card > p {
+  margin: 0;
+  color: $navy;
+  font-size: .86rem;
+  line-height: 1.65;
+  text-align: left;
+}
+.values-card { padding-inline: 24px; }
+.values-card ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.values-card li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 7px 0;
+  color: $navy;
+  font-size: .72rem;
+  line-height: 1.25;
+
+  svg {
+    width: 16px;
+    height: 16px;
+    flex: 0 0 16px;
+    color: #4bb67a;
+  }
+  span { font-weight: 600; }
+}
+
+.about-philosophy {
+  position: relative;
+  min-height: 230px;
+  margin-top: 24px;
+  overflow: hidden;
+  background: $white;
+  border-radius: 8px 8px 24px 24px;
+  box-shadow: 0 8px 24px rgba($navy, .07);
+  scroll-margin-top: 90px;
+}
+.philosophy-copy {
+  position: relative;
+  z-index: 2;
+  max-width: 760px;
+  padding: 28px 32px 32px;
+  text-align: left;
+
+  h2 {
+    margin: 12px 0 10px;
+    color: $navy;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.18rem;
+  }
+  p {
+    margin: 0 0 12px;
+    color: $navy;
+    font-size: .85rem;
+    line-height: 1.55;
+  }
+  strong {
+    color: $blue;
+    font-size: .9rem;
+  }
+}
+.philosophy-kicker {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: $blue !important;
+  font-size: .72rem !important;
+  font-weight: 800;
+  text-transform: uppercase;
+
+  span {
+    width: 24px;
+    height: 2px;
+    background: $blue-light;
+  }
+}
+.philosophy-decoration {
+  position: absolute;
+  right: -20px;
+  bottom: -25px;
+  width: 270px;
+  height: 170px;
+  border-radius: 50% 0 24px 0;
+  background: linear-gradient(145deg, rgba($green, .12), rgba($blue-light, .15));
+}
+.philosophy-decoration::after {
+  content: '';
+  position: absolute;
+  right: -40px;
+  bottom: -55px;
+  width: 220px;
+  height: 220px;
+  border-radius: 52% 0 0;
+  background: rgba($blue-light, .62);
+  transform: rotate(-20deg);
+}
+.leaf {
+  position: absolute;
+  z-index: 2;
+  width: 38px;
+  height: 76px;
+  border-radius: 100% 0 100% 0;
+  background: rgba($white, .88);
+  transform: rotate(30deg);
+}
+.leaf-one { left: 55px; bottom: 32px; }
+.leaf-two { left: 92px; bottom: 48px; height: 58px; transform: rotate(58deg); }
+.leaf-three { left: 30px; bottom: 18px; height: 48px; transform: rotate(-8deg); }
+
+@media (max-width: 900px) {
+  .about-banner-grid { grid-template-columns: 62% 38%; }
+  .about-cards { grid-template-columns: 1fr 1fr; }
+  .values-card { grid-column: 1 / -1; }
+  .values-card ul {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .about-section { padding-bottom: 40px; }
+  .about-banner { min-height: 0; }
+  .about-banner-grid {
+    grid-template-columns: 1fr;
+    min-height: 0;
+  }
+  .about-banner-copy { padding: 48px 0 36px; }
+  .about-title { font-size: clamp(1.8rem, 8.5vw, 2.35rem) !important; }
+  .about-title br { display: none; }
+  .about-lead br { display: none; }
+  .about-image-placeholder {
+    height: 180px;
+    margin-bottom: 32px;
+  }
+  .about-cards { grid-template-columns: 1fr; }
+  .values-card { grid-column: auto; }
+  .values-card ul { grid-template-columns: 1fr; }
+  .about-card { min-height: 0; }
+  .philosophy-copy { padding: 24px 20px 170px; }
+  .philosophy-decoration { right: -35px; }
+}
