@@ -5,13 +5,17 @@ import WaterDropOutlinedIcon from '@mui/icons-material/WaterDropOutlined'
 import AssignmentOutlinedIcon from '@mui/icons-material/AssignmentOutlined'
 import ArrowForwardIcon from '@mui/icons-material/ArrowForward'
 import { ServiceCard } from './ServiceCard'
+import sustainableImage from '../../assets/optimized/Sustentavel-card.jpg'
+import projectsImage from '../../assets/optimized/Projetos-card.jpg'
+import sanitationImage from '../../assets/optimized/Saneamento-card.jpg'
+import consultingImage from '../../assets/optimized/Consultoria Tecnica-card.jpg'
 import './Services.scss'
 
 const services = [
-  { number: '01', title: 'Gestão Ambiental', description: 'Diagnóstico, licenciamento, monitoramento e controle ambiental.', icon: <ParkOutlinedIcon /> },
-  { number: '02', title: 'Projetos de Engenharia', description: 'Planejamento, desenvolvimento e execução de soluções técnicas.', icon: <ConstructionOutlinedIcon /> },
-  { number: '03', title: 'Saneamento Básico', description: 'Soluções para tratamento, reúso e gestão eficiente da água.', icon: <WaterDropOutlinedIcon /> },
-  { number: '04', title: 'Consultoria Técnica', description: 'Suporte especializado para adequação e regularização de empreendimentos.', icon: <AssignmentOutlinedIcon /> },
+  { number: '01', title: 'Gestão Ambiental', description: 'Diagnóstico, licenciamento, monitoramento e controle ambiental.', icon: <ParkOutlinedIcon />, image: sustainableImage },
+  { number: '02', title: 'Projetos de Engenharia', description: 'Planejamento, desenvolvimento e execução de soluções técnicas.', icon: <ConstructionOutlinedIcon />, image: projectsImage },
+  { number: '03', title: 'Saneamento Básico', description: 'Soluções para tratamento, reúso e gestão eficiente da água.', icon: <WaterDropOutlinedIcon />, image: sanitationImage },
+  { number: '04', title: 'Consultoria Técnica', description: 'Suporte especializado para adequação e regularização de empreendimentos.', icon: <AssignmentOutlinedIcon />, image: consultingImage },
 ]
 
 export function Services() {

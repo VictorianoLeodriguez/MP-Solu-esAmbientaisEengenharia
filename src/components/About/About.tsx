@@ -4,7 +4,6 @@ import GpsFixedOutlinedIcon from '@mui/icons-material/GpsFixedOutlined'
 import VisibilityOutlinedIcon from '@mui/icons-material/VisibilityOutlined'
 import DiamondOutlinedIcon from '@mui/icons-material/DiamondOutlined'
 import CheckCircleIcon from '@mui/icons-material/CheckCircle'
-import ImageOutlinedIcon from '@mui/icons-material/ImageOutlined'
 import { motion } from 'motion/react'
 import './About.scss'
 
@@ -46,9 +45,6 @@ export function About() {
             >
               Conheça nossa história
             </Button>
-          </div>
-          <div className="about-image-placeholder" aria-label="Espaço reservado para fotografia institucional">
-            <ImageOutlinedIcon aria-hidden="true" />
           </div>
         </div>
       </motion.div>

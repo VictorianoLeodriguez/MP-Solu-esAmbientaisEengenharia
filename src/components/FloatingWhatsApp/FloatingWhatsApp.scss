@@ -1,0 +1,34 @@
+.floating-whatsapp.MuiIconButton-root {
+  position: fixed;
+  z-index: 1200;
+  right: 24px;
+  bottom: 24px;
+  width: 60px;
+  height: 60px;
+  color: #fff;
+  background: #25d366;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, .2);
+  transition: transform .2s ease, box-shadow .2s ease, background-color .2s ease;
+
+  &:hover {
+    transform: translateY(-3px) scale(1.04);
+    background: #20ba5a;
+    box-shadow: 0 12px 26px rgba(0, 0, 0, .24);
+  }
+
+  svg { font-size: 31px; }
+  &:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+}
+
+@media (max-width: 600px) {
+  .floating-whatsapp.MuiIconButton-root {
+    right: 16px;
+    bottom: 16px;
+    width: 54px;
+    height: 54px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .floating-whatsapp.MuiIconButton-root { transition: none; }
+}

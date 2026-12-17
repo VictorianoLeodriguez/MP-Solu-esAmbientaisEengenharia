@@ -3,12 +3,15 @@ import { IconButton } from '@mui/material'
 import ArrowBackIosNewIcon from '@mui/icons-material/ArrowBackIosNew'
 import ArrowForwardIosIcon from '@mui/icons-material/ArrowForwardIos'
 import { ProjectCard } from './ProjectCard'
+import sanitationImage from '../../assets/optimized/Saneamento-card.jpg'
+import sustainableImage from '../../assets/optimized/Sustentavel-card.jpg'
+import projectsImage from '../../assets/optimized/Projetos-card.jpg'
 import './Projects.scss'
 
 const projects = [
-  { name: 'Projeto Demonstrativo 01', description: 'Conteúdo provisório para uma futura apresentação de obra ou estudo técnico.', category: 'Saneamento básico' },
-  { name: 'Projeto Demonstrativo 02', description: 'Modelo provisório para registro de projeto ambiental ou de engenharia.', category: 'Gestão ambiental' },
-  { name: 'Projeto Demonstrativo 03', description: 'Conteúdo provisório para apresentação futura de infraestrutura.', category: 'Infraestrutura' },
+  { name: 'Projeto Demonstrativo 01', description: 'Conteúdo provisório para uma futura apresentação de obra ou estudo técnico.', category: 'Saneamento básico', image: sanitationImage },
+  { name: 'Projeto Demonstrativo 02', description: 'Modelo provisório para registro de projeto ambiental ou de engenharia.', category: 'Gestão ambiental', image: sustainableImage },
+  { name: 'Projeto Demonstrativo 03', description: 'Conteúdo provisório para apresentação futura de infraestrutura.', category: 'Infraestrutura', image: projectsImage },
 ]
 
 export function Projects() {

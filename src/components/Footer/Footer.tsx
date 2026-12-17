@@ -7,14 +7,6 @@ import LinkedInIcon from '@mui/icons-material/LinkedIn'
 import { company } from '../../config/company'
 import './Footer.scss'
 
-const links = [
-  ['Início', '#inicio'],
-  ['Sobre nós', '#sobre'],
-  ['Serviços', '#servicos'],
-  ['Projetos', '#projetos'],
-  ['Contato', '#contato'],
-] as const
-
 export function Footer() {
   return (
     <footer className="site-footer">
@@ -23,15 +15,13 @@ export function Footer() {
           <Link href="#inicio" className="footer-logo" underline="none" aria-label="Página inicial"><span>{company.name}</span></Link>
           <Typography>{company.description}</Typography>
         </Box>
-        <Box className="footer-links">
-          <Typography component="h3">Navegação</Typography>
-          {links.map(([label, href]) => <Link key={href} href={href} underline="none">{label}</Link>)}
-        </Box>
         <Box className="footer-contact">
           <Typography component="h3">Contato</Typography>
-          <p><LocationOnOutlinedIcon />{company.address}</p>
-          <p><PhoneOutlinedIcon /><Link href={company.phoneHref}>{company.phoneLabel}</Link></p>
-          <p><EmailOutlinedIcon /><Link href={`mailto:${company.email}`}>{company.email}</Link></p>
+          <div className="footer-contact-list">
+            <p><LocationOnOutlinedIcon /><span>{company.address}</span></p>
+            <p><PhoneOutlinedIcon /><Link href={company.phoneHref}>{company.phoneLabel}</Link></p>
+            <p><EmailOutlinedIcon /><Link href={`mailto:${company.email}`}>{company.email}</Link></p>
+          </div>
         </Box>
         <Box className="footer-social">
           <Typography component="h3">Redes sociais</Typography>

@@ -1,13 +1,17 @@
+const phoneNumber = '5511992909409'
+
 export const company = {
   name: 'MP',
   fullName: 'MP Soluções Ambientais e Engenharia',
+  legalName: 'MP Soluções Ambientais Ltda.',
+  cnpj: '67.062.883/0001-35',
   description:
     'Soluções técnicas em engenharia, infraestrutura e meio ambiente com foco em qualidade, segurança e responsabilidade.',
-  phoneLabel: '(00) 00000-0000',
-  phoneHref: 'tel:+000000000000',
+  phoneLabel: '+55 (11) 99290-9409',
+  phoneHref: `tel:+${phoneNumber}`,
   email: 'contato@exemplo.com.br',
-  whatsappHref: 'https://wa.me/000000000000',
-  address: 'Endereço regional provisório',
+  whatsappHref: `https://wa.me/${phoneNumber}?text=${encodeURIComponent('Olá! Gostaria de solicitar um orçamento.')}`,
+  address: 'Rua José Manuel da Rocha, 255 - Progresso, Itu - SP',
   social: {
     instagram: '#',
     linkedin: '#',

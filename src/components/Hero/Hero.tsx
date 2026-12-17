@@ -1,8 +1,9 @@
-import { Box, Button, Stack, Typography } from '@mui/material'
+import { Button, Stack, Typography } from '@mui/material'
 import WhatsAppIcon from '@mui/icons-material/WhatsApp'
 import ArrowForwardIcon from '@mui/icons-material/ArrowForward'
 import { motion } from 'motion/react'
 import { company } from '../../config/company'
+import projectsImage from '../../assets/optimized/Projetos-hero.jpg'
 import './Hero.scss'
 
 export function Hero() {
@@ -29,8 +30,8 @@ export function Hero() {
             </Button>
           </Stack>
         </motion.div>
-        <motion.div initial={{ opacity: 0, x: 30 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: .7, delay: .12 }} className="hero-image-placeholder" aria-label="Espaço reservado para imagem principal">
-          <Box className="image-frame" />
+        <motion.div initial={{ opacity: 0, x: 30 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: .7, delay: .12 }} className="hero-image-placeholder">
+          <img src={projectsImage} alt="Estruturas metálicas de uma obra de engenharia" fetchPriority="high" />
         </motion.div>
       </div>
     </section>

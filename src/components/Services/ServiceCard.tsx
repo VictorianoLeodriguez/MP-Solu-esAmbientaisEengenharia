@@ -7,12 +7,14 @@ type Props = {
   title: string
   description: string
   icon: React.ReactNode
+  image: string
 }
 
-export function ServiceCard({ number, title, description, icon }: Props) {
+export function ServiceCard({ number, title, description, icon, image }: Props) {
   return (
     <motion.article whileHover={{ y: -8 }} transition={{ duration: .22 }} className="service-card">
-      <Box className="service-image" aria-label={`Espaço reservado para imagem de ${title}`}>
+      <Box className="service-image">
+        <img src={image} alt={title} loading="lazy" decoding="async" />
         <Box className="service-number">{number}</Box>
       </Box>
       <Box className="service-content">

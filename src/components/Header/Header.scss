@@ -9,6 +9,8 @@
   &.is-scrolled { box-shadow: 0 8px 28px rgba(6, 43, 67, .12) !important; }
 }
 .header-inner {
+  position: relative;
+  display: flex !important;
   width: min(1160px, calc(100% - 48px));
   height: 82px;
   margin-inline: auto;
@@ -31,7 +33,14 @@
   font-weight: 800;
   letter-spacing: .08em;
 }
-.desktop-nav { display: flex; align-items: center; gap: 28px; }
+.desktop-nav {
+  position: absolute;
+  left: 50%;
+  display: flex;
+  align-items: center;
+  gap: clamp(14px, 1.8vw, 28px);
+  transform: translateX(-50%);
+}
 .nav-link {
   color: $navy !important;
   font-size: .9rem;
@@ -39,16 +48,21 @@
   transition: color .2s ease;
   &:hover { color: $blue-light !important; }
 }
-.header-cta { background: $blue !important; padding: 11px 18px !important; }
+.header-cta {
+  margin-left: auto !important;
+  background: $blue !important;
+  padding: 11px 18px !important;
+}
 .menu-button { display: none !important; color: $navy !important; }
 .drawer-content { width: min(340px, 86vw); padding: 20px; display: flex; flex-direction: column; gap: 8px; }
 .drawer-top { display: flex; align-items: center; justify-content: space-between; min-height: 56px; margin-bottom: 12px; }
 .drawer-link { color: $navy; padding: 14px 8px; font-weight: 700; border-bottom: 1px solid $border; }
 
-@media (max-width: 900px) {
+@media (max-width: 1024px) {
   .site-header, .header-inner { height: 68px; }
   .header-inner { width: calc(100% - 32px); }
   .desktop-nav { display: none; }
+  .header-cta { display: none !important; }
   .menu-button { display: inline-flex !important; }
   .brand-placeholder { width: 108px; height: 46px; }
 }

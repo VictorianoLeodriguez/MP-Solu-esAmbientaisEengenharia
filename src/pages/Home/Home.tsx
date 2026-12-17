@@ -6,6 +6,7 @@ import { About } from '../../components/About/About'
 import { Projects } from '../../components/Projects/Projects'
 import { ContactBanner } from '../../components/ContactBanner/ContactBanner'
 import { Footer } from '../../components/Footer/Footer'
+import { FloatingWhatsApp } from '../../components/FloatingWhatsApp/FloatingWhatsApp'
 
 export function Home() {
   return (
@@ -20,6 +21,7 @@ export function Home() {
         <ContactBanner />
       </main>
       <Footer />
+      <FloatingWhatsApp />
     </>
   )
 }

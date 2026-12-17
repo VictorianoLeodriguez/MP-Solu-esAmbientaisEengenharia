@@ -35,10 +35,10 @@ export function Header() {
           {links.map(([label, href]) => (
             <Link key={href} href={href} underline="none" className="nav-link">{label}</Link>
           ))}
-          <Button href={company.whatsappHref} target="_blank" rel="noreferrer" variant="contained" className="header-cta" startIcon={<WhatsAppIcon />}>
-            Solicitar Orçamento
-          </Button>
         </Box>
+        <Button href={company.whatsappHref} target="_blank" rel="noreferrer" variant="contained" className="header-cta" startIcon={<WhatsAppIcon />}>
+          Solicitar Orçamento
+        </Button>
         <IconButton className="menu-button" aria-label="Abrir menu" onClick={() => setOpen(true)}>
           <MenuIcon />
         </IconButton>
